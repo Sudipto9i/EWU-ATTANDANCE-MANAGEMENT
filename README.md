@@ -25,4 +25,4 @@ Oracle APEX 26.2, Oracle SQL, PL/SQL triggers
 4. Import `app/ewu_attendance_app.sql` in App Builder > Import
 
 ## Author
-Your name, student ID
+Sudipto Balo , 2024-3-60-267
